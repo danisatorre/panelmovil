@@ -1,0 +1,21 @@
+{
+  "puerto": 8765,
+  "token": "",
+  "redes_permitidas": [
+    "127.0.0.0/8",
+    "192.168.0.0/16",
+    "10.0.0.0/8",
+    "172.16.0.0/12"
+  ],
+  "lhm_url": "http://127.0.0.1:8085/data.json",
+  "adb": {
+    "activado": true,
+    "ruta": "",
+    "pantalla_siempre_encendida": true
+  },
+  "modo_noche": {
+    "activado": false,
+    "desde": "23:00",
+    "hasta": "08:00"
+  }
+}

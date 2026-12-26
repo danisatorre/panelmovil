@@ -1,0 +1,11 @@
+# Se crea en cada PC y contiene el token: no subir
+pc/config/ajustes.json
+
+# Registro y temporales
+pc/registro.log*
+__pycache__/
+*.pyc
+
+# Herramientas que descarga cada usuario (ver README)
+pc/platform-tools/
+pc/presentmon/

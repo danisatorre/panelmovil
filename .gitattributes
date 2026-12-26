@@ -1,0 +1,5 @@
+* text=auto
+# Se conservan tal cual (CRLF y BOM para Windows)
+*.ps1 -text
+*.bat -text
+*.png binary

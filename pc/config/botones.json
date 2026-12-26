@@ -1,0 +1,22 @@
+{
+  "_ayuda": "Tipos de accion: abrir (programa, ruta, URL o nombre del menu Inicio), atajo (p. ej. ctrl+shift+m), comando (linea de cmd), script (ruta a .bat/.ps1/.py), aviso (solo muestra un mensaje). 'confirmar' pide confirmacion en el movil y 'deshacer' ofrece un boton para revertir. Iconos disponibles: discord, navegador, mando, carpeta, claude, codigo, terminal, camara, micro, auriculares, pantalla, apagar, musica, volumen, play, web, estrella, lapiz, lupa, paquete, avion, docker, github, git, reiniciar, parar, lista. Tras editar este archivo basta con recargar el panel.",
+  "columnas": 4,
+  "botones": [
+    { "texto": "Discord",       "icono": "discord",     "color": "#5865F2", "accion": "abrir", "valor": "Discord" },
+    { "texto": "Brave",         "icono": "navegador",   "color": "#E8501F", "accion": "abrir", "valor": "Brave" },
+    { "texto": "Steam",         "icono": "mando",       "color": "#2A475E", "accion": "abrir", "valor": "steam://open/main" },
+    { "texto": "Explorador",    "icono": "carpeta",     "color": "#C99A06", "accion": "abrir", "valor": "explorer.exe" },
+
+    { "texto": "Claude",        "icono": "claude",      "color": "#C9653F", "accion": "abrir", "valor": "Claude" },
+    { "texto": "VS Code",       "icono": "codigo",      "color": "#0A6EBD", "accion": "abrir", "valor": "Visual Studio Code" },
+    { "texto": "Terminal",      "icono": "terminal",    "color": "#34495E", "accion": "comando", "valor": "start powershell" },
+    { "texto": "Captura",       "icono": "camara",      "color": "#138D75", "accion": "atajo", "valor": "win+shift+s" },
+
+    { "texto": "Micro Discord", "icono": "micro",       "color": "#7D3C98", "accion": "atajo", "valor": "ctrl+alt+shift+m" },
+    { "texto": "Ensordecer",    "icono": "auriculares", "color": "#7D3C98", "accion": "atajo", "valor": "ctrl+alt+shift+d" },
+    { "texto": "YouTube",       "icono": "play",        "color": "#CC0000", "accion": "abrir", "valor": "https://www.youtube.es" },
+    { "texto": "Apagar",        "icono": "apagar",      "color": "#B03A2E", "accion": "comando", "valor": "shutdown /s /t 30",
+      "confirmar": "¿Apagar el ordenador? Se apagará en 30 segundos.",
+      "deshacer": "shutdown /a" }
+  ]
+}
